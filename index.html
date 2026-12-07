@@ -466,38 +466,62 @@
         </p>
       </div>
 
-      <div class="nb-card" data-searchable>
-        <h3 style="margin-bottom:1rem;">First 4 Things To Do After Logging In</h3>
-        <ol class="step-list">
-          <li class="step-item">
-            <span class="step-num" aria-hidden="true">1</span>
-            <div class="step-body">
-              <strong>Change the Default Admin Password</strong>
-              <p>Go to <strong>Settings &rarr; Security</strong>, click <strong>Change Password</strong>, and save a password your officers will remember (write it in your org handover notebook or password manager!).</p>
-            </div>
-          </li>
-          <li class="step-item">
-            <span class="step-num" aria-hidden="true">2</span>
-            <div class="step-body">
-              <strong>Set Your Organization Name, Acronym &amp; Logo</strong>
-              <p>Go to <strong>Settings &rarr; Organization</strong>, fill in your Organization Name and Acronym, upload a logo (PNG/JPG/WebP under 5MB), and click <strong>Save Changes</strong>. This logo appears on your printed PDF reports.</p>
-            </div>
-          </li>
-          <li class="step-item">
-            <span class="step-num" aria-hidden="true">3</span>
-            <div class="step-body">
-              <strong>Create Accounts for Your Treasurer &amp; Auditor</strong>
-              <p>Go to <strong>Settings &rarr; User Management</strong> and click <strong>Add User</strong> so each officer has their own username and role instead of sharing the <code>admin</code> login.</p>
-            </div>
-          </li>
-          <li class="step-item">
-            <span class="step-num" aria-hidden="true">4</span>
-            <div class="step-body">
-              <strong>Set Beginning Balances (If Carrying Over Funds)</strong>
-              <p>If your organization already has starting cash from last semester, open <strong>Ledger &rarr; Other Assets</strong> and click <strong>Establish Beginning Balance</strong>.</p>
-            </div>
-          </li>
-        </ol>
+      <div class="split-showcase">
+        <div class="nb-card" data-searchable>
+          <h3 style="margin-bottom:1rem;">First 4 Things To Do After Logging In</h3>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div class="step-body">
+                <strong>Change the Default Admin Password</strong>
+                <p>Go to <strong>Settings &rarr; Security</strong>, click <strong>Change Password</strong>, and save a password your officers will remember (write it in your org handover notebook or password manager!).</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div class="step-body">
+                <strong>Set Your Organization Name, Acronym &amp; Logo</strong>
+                <p>Go to <strong>Settings &rarr; Organization</strong>, fill in your Organization Name and Acronym, upload a logo (PNG/JPG/WebP under 5MB), and click <strong>Save Changes</strong>. This logo appears on your printed PDF reports.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div class="step-body">
+                <strong>Create Accounts for Your Treasurer &amp; Auditor</strong>
+                <p>Go to <strong>Settings &rarr; User Management</strong> and click <strong>Add User</strong> so each officer has their own username and role instead of sharing the <code>admin</code> login.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">4</span>
+              <div class="step-body">
+                <strong>Set Beginning Balances (If Carrying Over Funds)</strong>
+                <p>If your organization already has starting cash from last semester, open <strong>Ledger &rarr; Other Assets</strong> and click <strong>Establish Beginning Balance</strong>.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <figure class="shot-figure">
+          <button
+            type="button"
+            class="shot-trigger"
+            data-lightbox-src="./assets/screenshots/login.png"
+            data-lightbox-title="ANINAW Sign-In Screen"
+            aria-label="Enlarge screenshot: ANINAW Sign-In Screen"
+          >
+            <img
+              src="./assets/screenshots/login.png"
+              alt="ANINAW login screen showing username and password fields with partner organization logos"
+              width="1440"
+              height="820"
+              loading="lazy"
+            />
+            <span class="shot-zoom-badge" aria-hidden="true">Click to enlarge</span>
+          </button>
+          <figcaption class="shot-caption">
+            <span><strong>Sign-In Screen</strong> &mdash; Open <code>http://localhost:5173</code> and enter your organization credentials.</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -528,23 +552,50 @@
         </article>
       </div>
 
-      <!-- Modules Grid -->
+      <!-- Dashboard & Events Showcase -->
+      <div class="split-showcase">
+        <div style="display:flex;flex-direction:column;gap:1.25rem;">
+          <article class="module-card" data-searchable>
+            <span class="nb-tag">1. Dashboard</span>
+            <h3>Automatic Financial Overview</h3>
+            <p>Your homepage automatically calculates <strong>Cash on Hand</strong>, <strong>Cash in Accounting</strong>, total income/expenses, budget utilization, and liquidation reminders. <strong>You never type directly into the summary boxes.</strong></p>
+          </article>
+
+          <article class="module-card" data-searchable>
+            <span class="nb-tag">2. Events &amp; Accounts</span>
+            <h3>Set Up Events First</h3>
+            <ol>
+              <li>Open <strong>Events &rarr; New Event</strong> before spending money on a project (enter name, dates, allocated budget, and fund source).</li>
+              <li>Check <strong>Accounts</strong> for standard titles like <code>1010 Cash on Hand</code> or <code>4010 Food Expense</code>. Add custom ones with <strong>Add New Account</strong>.</li>
+            </ol>
+          </article>
+        </div>
+
+        <figure class="shot-figure">
+          <button
+            type="button"
+            class="shot-trigger"
+            data-lightbox-src="./assets/screenshots/dashboard.png"
+            data-lightbox-title="Dashboard Overview"
+            aria-label="Enlarge screenshot: Dashboard Overview"
+          >
+            <img
+              src="./assets/screenshots/dashboard.png"
+              alt="ANINAW Dashboard showing Cash in Accounting, Cash on Hand, Income and Expense KPI cards, Recent Transactions, and Fund Overview"
+              width="1440"
+              height="820"
+              loading="lazy"
+            />
+            <span class="shot-zoom-badge" aria-hidden="true">Click to enlarge</span>
+          </button>
+          <figcaption class="shot-caption">
+            <span><strong>Dashboard Overview</strong> &mdash; Real-time Cash in Accounting, Cash on Hand, income/expense totals, and recent activity.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Journal & Ledger Grid -->
       <div class="grid-2">
-        <article class="module-card" data-searchable>
-          <span class="nb-tag">1. Dashboard</span>
-          <h3>Automatic Financial Overview</h3>
-          <p>Your homepage automatically calculates <strong>Cash on Hand</strong>, <strong>Cash in Accounting</strong>, total income/expenses, budget utilization, and liquidation reminders. <strong>You never type directly into the summary boxes.</strong></p>
-        </article>
-
-        <article class="module-card" data-searchable>
-          <span class="nb-tag">2. Events &amp; Accounts</span>
-          <h3>Set Up Events First</h3>
-          <ol>
-            <li>Open <strong>Events &rarr; New Event</strong> before spending money on a project (enter name, dates, allocated budget, and fund source).</li>
-            <li>Check <strong>Accounts</strong> for standard titles like <code>1010 Cash on Hand</code> or <code>4010 Food Expense</code>. Add custom ones with <strong>Add New Account</strong>.</li>
-          </ol>
-        </article>
-
         <article class="module-card" data-searchable>
           <span class="nb-tag">3. Journal</span>
           <h3>Recording Transactions &amp; Receipts</h3>
@@ -557,6 +608,27 @@
             <li><strong>To Collect:</strong> Receivables owed to or paid back to the org.</li>
           </ul>
           <p><strong>Receipt rule:</strong> Attach a clear PNG, JPG, or PDF receipt (max 5MB). Made a mistake? Use <strong>Void</strong> or <strong>Edit</strong> so the audit trail stays intact.</p>
+          <figure class="shot-figure" style="margin-top:auto;">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="./assets/screenshots/journal.png"
+              data-lightbox-title="General Journal &amp; Receipts"
+              aria-label="Enlarge screenshot: General Journal and Receipts"
+            >
+              <img
+                src="./assets/screenshots/journal.png"
+                alt="ANINAW General Journal table displaying transaction dates, reference numbers, accounts, running balances, receipt links, and the New Entry button"
+                width="1440"
+                height="820"
+                loading="lazy"
+              />
+              <span class="shot-zoom-badge" aria-hidden="true">Click to enlarge</span>
+            </button>
+            <figcaption class="shot-caption">
+              <span><strong>General Journal</strong> &mdash; Search entries, verify uploaded receipts, or click <strong>+ New Entry</strong>.</span>
+            </figcaption>
+          </figure>
         </article>
 
         <article class="module-card" data-searchable>
@@ -568,17 +640,66 @@
             <li><strong>Fund Management:</strong> Use <strong>Add Fund Source</strong> &rarr; <strong>Save Budget</strong> to monitor overall funds.</li>
             <li><strong>Documents:</strong> Store liquidation/withdrawal forms under <strong>General Documents</strong>; Journal receipts appear automatically in <strong>Ledger Receipts</strong>.</li>
           </ul>
+          <figure class="shot-figure" style="margin-top:auto;">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="./assets/screenshots/ledger.png"
+              data-lightbox-title="General Ledger &amp; Asset Tracking"
+              aria-label="Enlarge screenshot: General Ledger and Asset Tracking"
+            >
+              <img
+                src="./assets/screenshots/ledger.png"
+                alt="ANINAW General Ledger showing tabs for Other Assets, Funds, Supplies, Property Plant and Equipment, Inventory, and Liabilities"
+                width="1440"
+                height="820"
+                loading="lazy"
+              />
+              <span class="shot-zoom-badge" aria-hidden="true">Click to enlarge</span>
+            </button>
+            <figcaption class="shot-caption">
+              <span><strong>General Ledger</strong> &mdash; Switch tabs for Other Assets, Supplies, PPE, Inventory, and Liabilities.</span>
+            </figcaption>
+          </figure>
         </article>
       </div>
 
-      <div class="callout callout--sky" data-searchable>
-        <svg class="callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
-        <div>
-          <strong>Generating Official Reports &amp; Excel Logs</strong>
-          <p style="margin-top:0.25rem;">
-            Go to <strong>Financial Reports</strong>, choose your date range, and view the <em>Statement of Assets and Liabilities</em>, <em>Statement of Activities</em>, or <em>Statement of Cash Flows</em>. Click <strong>Export CSV</strong> or <strong>Download PDF</strong> anytime—and remember that <code>data/reports/transactions_log.csv</code> inside your project folder also updates live for Excel!
-          </p>
+      <!-- Financial Reports Showcase -->
+      <div class="split-showcase">
+        <div class="callout callout--sky" data-searchable>
+          <svg class="callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          <div>
+            <strong>Generating Official Reports &amp; Excel Logs</strong>
+            <p style="margin-top:0.25rem;">
+              Go to <strong>Financial Reports</strong>, choose your date range, and view the <em>Statement of Assets and Liabilities</em>, <em>Statement of Activities</em>, or <em>Statement of Cash Flows</em>.
+            </p>
+            <p style="margin-top:0.45rem;">
+              Click <strong>Export CSV</strong> or <strong>Print PDF</strong> anytime to download formal reports—and remember that <code>data/reports/transactions_log.csv</code> inside your project folder also updates live for Excel!
+            </p>
+          </div>
         </div>
+
+        <figure class="shot-figure">
+          <button
+            type="button"
+            class="shot-trigger"
+            data-lightbox-src="./assets/screenshots/reports.png"
+            data-lightbox-title="Financial Reports &amp; PDF/CSV Export"
+            aria-label="Enlarge screenshot: Financial Reports and PDF/CSV Export"
+          >
+            <img
+              src="./assets/screenshots/reports.png"
+              alt="ANINAW Financial Reports showing the Statement of Activities with date filters, Export CSV, and Print PDF controls"
+              width="1440"
+              height="820"
+              loading="lazy"
+            />
+            <span class="shot-zoom-badge" aria-hidden="true">Click to enlarge</span>
+          </button>
+          <figcaption class="shot-caption">
+            <span><strong>Financial Reports</strong> &mdash; Printable Statement of Activities, Balance Sheet, Cash Flows, and CSV/PDF export.</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -660,33 +781,57 @@
         <p>Which account is locked out? Choose the matching option below.</p>
       </div>
 
-      <div class="grid-2">
-        <article class="nb-card nb-card--sky" data-searchable>
-          <span class="nb-tag nb-tag--navy">Option A &bull; No Commands Needed</span>
-          <h3 style="margin-top:0.75rem;">Treasurer, Auditor, or Secondary User</h3>
-          <ol class="step-list" style="margin-top:0.9rem;">
-            <li class="step-item">
-              <span class="step-num" aria-hidden="true">1</span>
-              <div class="step-body"><p>Ask anyone with an <strong>ADMIN</strong> login on your team to sign in to ANINAW.</p></div>
-            </li>
-            <li class="step-item">
-              <span class="step-num" aria-hidden="true">2</span>
-              <div class="step-body"><p>Open <strong>Settings &rarr; User Management</strong>.</p></div>
-            </li>
-            <li class="step-item">
-              <span class="step-num" aria-hidden="true">3</span>
-              <div class="step-body"><p>Click the <strong>Key icon (Reset Password)</strong> next to your username and enter a new password. Done!</p></div>
-            </li>
-          </ol>
-        </article>
+      <div class="split-showcase">
+        <div style="display:flex;flex-direction:column;gap:1.25rem;">
+          <article class="nb-card nb-card--sky" data-searchable>
+            <span class="nb-tag nb-tag--navy">Option A &bull; No Commands Needed</span>
+            <h3 style="margin-top:0.75rem;">Treasurer, Auditor, or Secondary User</h3>
+            <ol class="step-list" style="margin-top:0.9rem;">
+              <li class="step-item">
+                <span class="step-num" aria-hidden="true">1</span>
+                <div class="step-body"><p>Ask anyone with an <strong>ADMIN</strong> login on your team to sign in to ANINAW.</p></div>
+              </li>
+              <li class="step-item">
+                <span class="step-num" aria-hidden="true">2</span>
+                <div class="step-body"><p>Open <strong>Settings &rarr; User Management</strong>.</p></div>
+              </li>
+              <li class="step-item">
+                <span class="step-num" aria-hidden="true">3</span>
+                <div class="step-body"><p>Click the <strong>Key icon (Reset Password)</strong> next to your username and enter a new password. Done!</p></div>
+              </li>
+            </ol>
+          </article>
 
-        <article class="nb-card nb-card--gold" data-searchable>
-          <span class="nb-tag nb-tag--coral">Option B &bull; Admin Lockout Rescue</span>
-          <h3 style="margin-top:0.75rem;">Locked Out of the Main <code>admin</code> Account</h3>
-          <p style="margin-top:0.5rem;">
-            First, try the default password <code>admin123</code> in case it was never changed. If that says <strong>Invalid credentials</strong>, use the <strong>One-Command Rescue Tool</strong> below—it updates <em>only</em> the password and keeps 100% of your records safe.
-          </p>
-        </article>
+          <article class="nb-card nb-card--gold" data-searchable>
+            <span class="nb-tag nb-tag--coral">Option B &bull; Admin Lockout Rescue</span>
+            <h3 style="margin-top:0.75rem;">Locked Out of the Main <code>admin</code> Account</h3>
+            <p style="margin-top:0.5rem;">
+              First, try the default password <code>admin123</code> in case it was never changed. If that says <strong>Invalid credentials</strong>, use the <strong>One-Command Rescue Tool</strong> below—it updates <em>only</em> the password and keeps 100% of your records safe.
+            </p>
+          </article>
+        </div>
+
+        <figure class="shot-figure">
+          <button
+            type="button"
+            class="shot-trigger"
+            data-lightbox-src="./assets/screenshots/settings-users.png"
+            data-lightbox-title="System Settings — User Management"
+            aria-label="Enlarge screenshot: System Settings — User Management"
+          >
+            <img
+              src="./assets/screenshots/settings-users.png"
+              alt="ANINAW System Settings User Management tab listing Admin, Treasurer, and Auditor accounts with Add User button and Key icon to reset passwords"
+              width="1440"
+              height="820"
+              loading="lazy"
+            />
+            <span class="shot-zoom-badge" aria-hidden="true">Click to enlarge</span>
+          </button>
+          <figcaption class="shot-caption">
+            <span><strong>User Management</strong> &mdash; Admins can add officers or click the Key icon to reset any Treasurer or Auditor password.</span>
+          </figcaption>
+        </figure>
       </div>
 
       <!-- INTERACTIVE PASSWORD RESET BUILDER -->
@@ -896,5 +1041,17 @@
       </div>
     </div>
   </footer>
+
+  <dialog id="shot-lightbox" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-head">
+      <h1 id="lightbox-title">Screen Preview</h1>
+      <form method="dialog">
+        <button type="submit" value="close" class="nb-btn" autofocus>Close</button>
+      </form>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="" alt="" width="1440" height="820" />
+    </div>
+  </dialog>
 </body>
 </html>

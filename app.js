@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initOsTabs();
   initPasswordBuilder();
   initGuideSearch();
+  initScreenshotLightbox();
 });
 
 function initResponsiveNavbar() {
@@ -372,4 +373,40 @@ function initGuideSearch() {
     applyFilter();
     input.focus();
   });
+}
+
+function initScreenshotLightbox() {
+  const dialog = document.getElementById('shot-lightbox');
+  const titleEl = document.getElementById('lightbox-title');
+  const imgEl = document.getElementById('lightbox-img');
+  if (!dialog || !titleEl || !imgEl) return;
+
+  document.addEventListener('click', (event) => {
+    const trigger = event.target.closest('.shot-trigger');
+    if (!trigger) return;
+    titleEl.textContent = trigger.getAttribute('data-lightbox-title') || 'Screen Preview';
+    imgEl.src = trigger.getAttribute('data-lightbox-src') || '';
+    imgEl.alt = trigger.querySelector('img')?.alt || '';
+    if (typeof dialog.showModal === 'function') {
+      dialog.showModal();
+    }
+  });
+
+  dialog.addEventListener('close', () => {
+    dialog.returnValue = '';
+  });
+
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const outside = (e) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (e) => {
+      pressedOutside = outside(e);
+    });
+    dialog.addEventListener('pointerup', (e) => {
+      if (pressedOutside && outside(e)) dialog.close();
+    });
+  }
 }
